@@ -10,7 +10,7 @@ Programmer interested in building projects and developing websites.
 
 ### Projects
 
-**[IPTVChannel](https://oltv.netlify.app)**
+**[IPTVChannel](https://github.com/3ez77ze/iptvchannel**
 
 A website providing free TV channels.
 
