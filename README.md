@@ -5,7 +5,7 @@ Programmer interested in building projects and developing websites.
 
 ### Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=python,html,js,bash&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,html,js,bash,powershell,lua&theme=dark" />
 </p>
 
 ### Applications
