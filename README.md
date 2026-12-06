@@ -1,16 +1,56 @@
-## Hi there 👋
+\<div align="center">
 
-<!--
-**3ez77ze/3ez77ze** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 3ez77ze
 
-Here are some ideas to get you started:
+**Developer · Programmer**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+`Python` / `HTML` / `JavaScript`
+
+\<br>
+
+
+\
+
+
+\</div>
+
+---
+
+### About
+
+I'm a programmer who enjoys building websites and working on different projects.
+
+Currently working with Python, HTML and JavaScript.
+
+### Projects
+
+\<table> \<tr> \<td width="100%">
+
+#### IPTVChannel
+
+A website providing free TV channels.
+
+[Visit Website](https://oltv.netlify.app)
+
+\</td> \</tr> \</table>
+
+---
+
+### Tech Stack
+
+| Language   | Experience      |
+| :--------- | :-------------- |
+| Python     | Programming     |
+| HTML       | Web development |
+| JavaScript | Web development |
+
+---
+
+\<div align="center">
+
+**3ez77ze**
+
+\<sub>Building things with code.\</sub>
+
+\</div>
+
