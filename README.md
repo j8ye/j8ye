@@ -12,7 +12,7 @@ Programmer interested in building projects and developing websites.
 
 **[IPTVChannel](https://github.com/3ez77ze/iptvchannel)**
 
-A website providing free TV channels.
+A repo providing free TV channels.
 
 ### Links
 
