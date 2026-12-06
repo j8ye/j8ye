@@ -10,7 +10,7 @@ Programmer interested in building projects and developing websites.
 
 ### Applications
 <p>
-  <img src="https://skillicons.dev/icons?i=git,kali&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=github,powershell,kali&theme=dark" />
 </p>
 
 ### Operating Systems
