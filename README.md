@@ -16,6 +16,6 @@ A website providing free TV channels.
 
 ### Links
 
-- Website: https://oltv.netlify.app
+- IptvChannel Website: https://oltv.netlify.app
 - GitHub: https://github.com/3ez77ze
 
