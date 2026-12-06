@@ -10,12 +10,12 @@ Programmer interested in building projects and developing websites.
 
 ### Applications
 <p>
-  <img src="https://skillicons.dev/icons?i=github,powershell,kali&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=powershell,visualstudio&theme=dark" />
 </p>
 
 ### Operating Systems
 <p>
-  <img src="https://skillicons.dev/icons?i=windows,kali&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=windows,kali,linux&theme=dark" />
 </p>
 
 ### Projects
@@ -27,6 +27,8 @@ A repo providing free TV channels.
 ### Links
 
 - IptvChannel Website: https://oltv.netlify.app
-- GitHub: https://github.com/3ez77ze
+- GitHub: https://github.com/3ez77ze <p>
+  <img src="https://skillicons.dev/icons?i=github&theme=dark" />
+</p>
 - Roblox: https://www.roblox.com/users/10012522289/profile
 
