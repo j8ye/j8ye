@@ -1,56 +1,21 @@
-\<div align="center">
-
 # 3ez77ze
 
-**Developer · Programmer**
+Programmer interested in building projects and developing websites.
 
-`Python` / `HTML` / `JavaScript`
+### Languages
 
-\<br>
-
-
-\
-
-
-\</div>
-
----
-
-### About
-
-I'm a programmer who enjoys building websites and working on different projects.
-
-Currently working with Python, HTML and JavaScript.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 ### Projects
 
-\<table> \<tr> \<td width="100%">
-
-#### IPTVChannel
+**[IPTVChannel](https://oltv.netlify.app)**
 
 A website providing free TV channels.
 
-[Visit Website](https://oltv.netlify.app)
+### Links
 
-\</td> \</tr> \</table>
-
----
-
-### Tech Stack
-
-| Language   | Experience      |
-| :--------- | :-------------- |
-| Python     | Programming     |
-| HTML       | Web development |
-| JavaScript | Web development |
-
----
-
-\<div align="center">
-
-**3ez77ze**
-
-\<sub>Building things with code.\</sub>
-
-\</div>
+- Website: https://oltv.netlify.app
+- GitHub: https://github.com/3ez77ze
 
